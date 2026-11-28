@@ -101,5 +101,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\background.jpg" />
+    <Resource Include="Image\instagram.png" />
+    <Resource Include="Image\telegramm.png" />
+    <Resource Include="Image\vk.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
