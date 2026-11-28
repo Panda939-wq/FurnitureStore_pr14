@@ -23,6 +23,18 @@ namespace FurnitureStore_Dolgireva_pr14.Pages
         public Main()
         {
             InitializeComponent();
+            items.Add(new Item("Шкаф", 20000, ""));
+            LoadItemd();
+        }
+
+        public void LoadItemd()
+        {
+            parent.Children.Clear();
+
+            foreach(Item item in items)
+            {
+                parent.Children.Add(new Elements.Item(item));
+            }
         }
     }
 }

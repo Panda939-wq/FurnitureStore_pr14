@@ -24,6 +24,13 @@ namespace FurnitureStore_Dolgireva_pr14
         {
             InitializeComponent();
             frame.NavigationUIVisibility = System.Windows.Navigation.NavigationUIVisibility.Hidden;
+
+            OpenPage(new Pages.Main());
+        }
+
+        public void OpenPage(Page page)
+        {
+            frame.Navigate(page);
         }
     }
 }
