@@ -32,5 +32,7 @@ namespace FurnitureStore_Dolgireva_pr14
         {
             frame.Navigate(page);
         }
+
+        
     }
 }

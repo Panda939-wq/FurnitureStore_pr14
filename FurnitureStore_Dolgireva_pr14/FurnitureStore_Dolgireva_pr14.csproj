@@ -115,5 +115,19 @@
     <Resource Include="Image\telegramm.png" />
     <Resource Include="Image\vk.png" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\Divan2.jpg" />
+    <Resource Include="Image\Stena.jpeg" />
+    <Resource Include="Image\Stol.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\hz.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\divan.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\divan3.jpg" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

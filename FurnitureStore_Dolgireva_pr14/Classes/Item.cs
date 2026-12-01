@@ -11,6 +11,11 @@ namespace FurnitureStore_Dolgireva_pr14.Classes
         public string name {  get; set; }
         public int price {  get; set; }
         public string src {  get; set; }
+
+
+        public int Quantity { get; set; } = 0;
+
+
         public Item(string name, int price, string src) {
             this.name = name;
             this.price = price;
